@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_terms_conditions.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_terms_conditions.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_certificate.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_certificate.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_business_details.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_business_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_licenses.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_licenses.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\header.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\header.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_training.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_training.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_language_selection.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_language_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_setting.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_setting.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_help_support.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_help_support.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.login_page.app-mergeReleaseResources-69:/layout/activity_certificate.xml",
+        "source": "com.example.login_page.app-main-71:/layout/activity_certificate.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_bank_details.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_bank_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_personal_details.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_personal_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\policy.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\policy.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-mergeReleaseResources-69:\\layout\\activity_privacy_policies.xml",
+        "source": "C:\\Users\\Hp\\.gradle\\daemon\\8.13\\com.example.login_page.app-main-71:\\layout\\activity_privacy_policies.xml"
+    },
+    {
+        "merged": "com.example.login_page.app-mergeReleaseResources-69:/layout/activity_home.xml",
+        "source": "com.example.login_page.app-main-71:/layout/activity_home.xml"
+    }
+]
